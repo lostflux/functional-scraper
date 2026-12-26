@@ -1,24 +1,24 @@
 {
-  "run_id": "20261225T141218Z",
-  "started_at": "2026-12-25T14:12:18Z",
-  "finished_at": "2026-12-25T14:13:51Z",
-  "duration_secs": 93,
+  "run_id": "20261226T133722Z",
+  "started_at": "2026-12-26T13:37:22Z",
+  "finished_at": "2026-12-26T13:38:57Z",
+  "duration_secs": 94,
   "dispatched": 4000,
-  "fetched_ok": 3828,
-  "hits": 50,
-  "errors": 151,
-  "throttled": 3,
-  "disallowed": 18,
-  "queued_left": 95457,
-  "shard": "data/articles/20261225T141218Z.jsonl.zst",
+  "fetched_ok": 3852,
+  "hits": 58,
+  "errors": 137,
+  "throttled": 4,
+  "disallowed": 7,
+  "queued_left": 94989,
+  "shard": "data/articles/20261226T133722Z.jsonl.zst",
   "hosts": {
     "404media.co": {
-      "fetched": 76,
-      "hits": 0,
+      "fetched": 42,
+      "hits": 2,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.0,
-      "weight": 0.03,
+      "recent_hit_ratio": 0.015,
+      "weight": 0.11,
       "dropped": null
     },
     "ai.meta.com": {
@@ -31,30 +31,30 @@
       "dropped": null
     },
     "anthropic.com": {
-      "fetched": 116,
-      "hits": 4,
-      "queued": 0,
-      "in_flight": 0,
-      "recent_hit_ratio": 0.001,
-      "weight": 0.06,
-      "dropped": null
-    },
-    "arstechnica.com": {
-      "fetched": 18,
+      "fetched": 4,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.075,
+      "recent_hit_ratio": 0.328,
+      "weight": 1.0,
+      "dropped": null
+    },
+    "arstechnica.com": {
+      "fetched": 20,
+      "hits": 2,
+      "queued": 0,
+      "in_flight": 0,
+      "recent_hit_ratio": 0.242,
       "weight": 1.0,
       "dropped": null
     },
     "aws.amazon.com": {
-      "fetched": 57,
+      "fetched": 60,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
       "recent_hit_ratio": 0.001,
-      "weight": 0.05,
+      "weight": 0.03,
       "dropped": null
     },
     "axios.com": {
@@ -67,8 +67,8 @@
       "dropped": "too many consecutive errors"
     },
     "bbc.co.uk": {
-      "fetched": 81,
-      "hits": 1,
+      "fetched": 85,
+      "hits": 2,
       "queued": 0,
       "in_flight": 0,
       "recent_hit_ratio": 0.0,
@@ -85,20 +85,20 @@
       "dropped": null
     },
     "blog.google": {
-      "fetched": 2,
-      "hits": 0,
-      "queued": 0,
-      "in_flight": 0,
-      "recent_hit_ratio": 0.405,
-      "weight": 1.0,
-      "dropped": null
-    },
-    "blogs.nvidia.com": {
       "fetched": 1,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
       "recent_hit_ratio": 0.45,
+      "weight": 1.0,
+      "dropped": null
+    },
+    "blogs.nvidia.com": {
+      "fetched": 3,
+      "hits": 0,
+      "queued": 0,
+      "in_flight": 0,
+      "recent_hit_ratio": 0.365,
       "weight": 1.0,
       "dropped": null
     },
@@ -112,16 +112,16 @@
       "dropped": "too many consecutive errors"
     },
     "cnbc.com": {
-      "fetched": 82,
-      "hits": 4,
+      "fetched": 94,
+      "hits": 5,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.013,
-      "weight": 0.52,
+      "recent_hit_ratio": 0.074,
+      "weight": 0.55,
       "dropped": null
     },
     "cnet.com": {
-      "fetched": 105,
+      "fetched": 108,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
@@ -130,12 +130,12 @@
       "dropped": null
     },
     "cnn.com": {
-      "fetched": 34,
-      "hits": 1,
+      "fetched": 68,
+      "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.025,
-      "weight": 1.0,
+      "recent_hit_ratio": 0.0,
+      "weight": 0.03,
       "dropped": null
     },
     "cohere.com": {
@@ -148,25 +148,25 @@
       "dropped": null
     },
     "deeplearningindaba.com": {
-      "fetched": 119,
+      "fetched": 14,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.0,
-      "weight": 0.03,
+      "recent_hit_ratio": 0.114,
+      "weight": 1.0,
       "dropped": null
     },
     "deepmind.google": {
-      "fetched": 117,
+      "fetched": 3,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.0,
-      "weight": 0.03,
+      "recent_hit_ratio": 0.365,
+      "weight": 1.0,
       "dropped": null
     },
     "engadget.com": {
-      "fetched": 104,
+      "fetched": 105,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
@@ -175,25 +175,34 @@
       "dropped": null
     },
     "foxnews.com": {
-      "fetched": 67,
-      "hits": 0,
+      "fetched": 58,
+      "hits": 2,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.0,
+      "recent_hit_ratio": 0.002,
       "weight": 0.03,
       "dropped": null
     },
-    "huggingface.co": {
-      "fetched": 16,
-      "hits": 4,
+    "hnrss.org": {
+      "fetched": 1,
+      "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.304,
+      "recent_hit_ratio": 0.45,
+      "weight": 1.0,
+      "dropped": null
+    },
+    "huggingface.co": {
+      "fetched": 57,
+      "hits": 6,
+      "queued": 0,
+      "in_flight": 0,
+      "recent_hit_ratio": 0.135,
       "weight": 1.0,
       "dropped": null
     },
     "ibm.com": {
-      "fetched": 67,
+      "fetched": 71,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
@@ -202,8 +211,8 @@
       "dropped": null
     },
     "mashable.com": {
-      "fetched": 91,
-      "hits": 3,
+      "fetched": 94,
+      "hits": 1,
       "queued": 0,
       "in_flight": 0,
       "recent_hit_ratio": 0.0,
@@ -220,21 +229,21 @@
       "dropped": null
     },
     "mistral.ai": {
-      "fetched": 11,
+      "fetched": 1,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.157,
+      "recent_hit_ratio": 0.45,
       "weight": 1.0,
       "dropped": null
     },
     "nbcnews.com": {
-      "fetched": 109,
-      "hits": 0,
+      "fetched": 104,
+      "hits": 2,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.0,
-      "weight": 0.03,
+      "recent_hit_ratio": 0.047,
+      "weight": 0.35,
       "dropped": null
     },
     "news.bbc.co.uk": {
@@ -247,11 +256,11 @@
       "dropped": null
     },
     "newyorker.com": {
-      "fetched": 74,
+      "fetched": 59,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.0,
+      "recent_hit_ratio": 0.001,
       "weight": 0.03,
       "dropped": null
     },
@@ -265,25 +274,34 @@
       "dropped": null
     },
     "nypost.com": {
-      "fetched": 8,
-      "hits": 6,
+      "fetched": 1,
+      "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.671,
+      "recent_hit_ratio": 0.45,
       "weight": 1.0,
       "dropped": null
     },
     "openai.com": {
-      "fetched": 27,
+      "fetched": 1,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.029,
+      "recent_hit_ratio": 0.45,
       "weight": 1.0,
       "dropped": null
     },
     "quantamagazine.org": {
-      "fetched": 75,
+      "fetched": 114,
+      "hits": 2,
+      "queued": 0,
+      "in_flight": 0,
+      "recent_hit_ratio": 0.112,
+      "weight": 0.83,
+      "dropped": null
+    },
+    "research.google": {
+      "fetched": 110,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
@@ -291,22 +309,13 @@
       "weight": 0.03,
       "dropped": null
     },
-    "research.google": {
-      "fetched": 56,
-      "hits": 0,
-      "queued": 0,
-      "in_flight": 0,
-      "recent_hit_ratio": 0.001,
-      "weight": 0.06,
-      "dropped": null
-    },
     "restofworld.org": {
-      "fetched": 18,
+      "fetched": 115,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.075,
-      "weight": 1.0,
+      "recent_hit_ratio": 0.0,
+      "weight": 0.03,
       "dropped": null
     },
     "scientificamerican.com": {
@@ -328,39 +337,39 @@
       "dropped": null
     },
     "semafor.com": {
-      "fetched": 23,
+      "fetched": 118,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.044,
-      "weight": 1.0,
+      "recent_hit_ratio": 0.0,
+      "weight": 0.03,
       "dropped": null
     },
     "singularityhub.com": {
-      "fetched": 16,
-      "hits": 0,
+      "fetched": 5,
+      "hits": 1,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.093,
+      "recent_hit_ratio": 0.368,
       "weight": 1.0,
       "dropped": null
     },
     "techcrunch.com": {
-      "fetched": 14,
+      "fetched": 18,
       "hits": 10,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.632,
+      "recent_hit_ratio": 0.539,
       "weight": 1.0,
       "dropped": null
     },
     "technologyreview.com": {
-      "fetched": 3,
+      "fetched": 95,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.365,
-      "weight": 1.0,
+      "recent_hit_ratio": 0.0,
+      "weight": 0.03,
       "dropped": null
     },
     "theatlantic.com": {
@@ -373,44 +382,44 @@
       "dropped": "too many consecutive errors"
     },
     "theconversation.com": {
-      "fetched": 23,
-      "hits": 0,
+      "fetched": 7,
+      "hits": 2,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.044,
+      "recent_hit_ratio": 0.395,
       "weight": 1.0,
       "dropped": null
     },
     "theguardian.com": {
-      "fetched": 115,
-      "hits": 3,
+      "fetched": 118,
+      "hits": 6,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.0,
-      "weight": 0.03,
+      "recent_hit_ratio": 0.005,
+      "weight": 0.04,
       "dropped": null
     },
     "theinformation.com": {
-      "fetched": 9,
+      "fetched": 2,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.194,
+      "recent_hit_ratio": 0.405,
       "weight": 1.0,
       "dropped": null
     },
     "thenextweb.com": {
-      "fetched": 120,
-      "hits": 9,
+      "fetched": 123,
+      "hits": 13,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.0,
-      "weight": 0.03,
+      "recent_hit_ratio": 0.026,
+      "weight": 0.19,
       "dropped": null
     },
     "theverge.com": {
-      "fetched": 85,
-      "hits": 5,
+      "fetched": 88,
+      "hits": 0,
       "queued": 0,
       "in_flight": 0,
       "recent_hit_ratio": 0.0,
@@ -418,16 +427,16 @@
       "dropped": null
     },
     "time.com": {
-      "fetched": 34,
+      "fetched": 33,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
-      "recent_hit_ratio": 0.014,
-      "weight": 0.56,
+      "recent_hit_ratio": 0.015,
+      "weight": 0.11,
       "dropped": null
     },
     "vox.com": {
-      "fetched": 104,
+      "fetched": 107,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
@@ -436,8 +445,8 @@
       "dropped": null
     },
     "wired.com": {
-      "fetched": 103,
-      "hits": 0,
+      "fetched": 96,
+      "hits": 2,
       "queued": 0,
       "in_flight": 0,
       "recent_hit_ratio": 0.0,
@@ -445,7 +454,7 @@
       "dropped": null
     },
     "zdnet.com": {
-      "fetched": 86,
+      "fetched": 88,
       "hits": 0,
       "queued": 0,
       "in_flight": 0,
